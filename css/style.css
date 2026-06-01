@@ -1,0 +1,26 @@
+body{
+    background: linear-gradient(135deg,#0f172a,#1e3a8a);
+    min-height:100vh;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.main-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    font-weight:bold;
+}
+
+.table th{
+    background:#2563eb;
+    color:white;
+}
+
+.table td{
+    height:90px;
+    vertical-align:middle;
+}
